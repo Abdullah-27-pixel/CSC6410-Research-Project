@@ -1,0 +1,17 @@
+flows,eligible_paths,expected_busiest_percent,probability_all_used_percent,classification
+4,1,100.0000,100.0000,exact theoretical model
+4,2,68.7500,87.5000,exact theoretical model
+4,3,59.2593,44.4444,exact theoretical model
+4,4,53.1250,9.3750,exact theoretical model
+8,1,100.0000,100.0000,exact theoretical model
+8,2,63.6719,99.2188,exact theoretical model
+8,3,50.9374,88.3402,exact theoretical model
+8,4,44.2261,62.2925,exact theoretical model
+16,1,100.0000,100.0000,exact theoretical model
+16,2,59.8190,99.9969,exact theoretical model
+16,3,45.8336,99.5433,exact theoretical model
+16,4,38.3688,96.0001,exact theoretical model
+32,1,100.0000,100.0000,exact theoretical model
+32,2,56.9975,100.0000,exact theoretical model
+32,3,42.0905,99.9993,exact theoretical model
+32,4,34.3554,99.9598,exact theoretical model
